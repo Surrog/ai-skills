@@ -1,6 +1,6 @@
 ---
 name: improve-code
-description: Improve code quality and performance. Use when asked to optimize code, or enhance quality.
+description: Improve code quality and performance. Use when asked to optimize code, or enhance quality, if the user is asking for code review, or comment on the state of the code, such as "this is messy", "slow" or "clean this up".
 ---
 
 Look at the code currently modified and adjacent code to improve quality and performance. Use when asked to review, optimize code, or enhance quality.
